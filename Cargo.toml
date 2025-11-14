@@ -1,0 +1,8 @@
+[package]
+name = "RustyPdf"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+lopdf = "0.32"
+pdf-writer = "0.12.0"
